@@ -4,14 +4,6 @@
 
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--               GLASSMORPHISM DEVELOPER DASHBOARD                 -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<img src="./assets/dashboard-hero.svg" width="100%" alt="SUMANTH — Futuristic Glassmorphism Developer Dashboard"/>
-
-<br/>
-
 <!-- ▸ TYPING TERMINAL -->
 <a href="https://github.com/saivenkatsumanth9-stack">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&repeat=true&width=780&height=28&lines=%24+initializing+glass.dashboard()%3B+%2F%2F+22+repos+%7C+54+stars;%24+loading+agentic_ai+%7C+rag_pipelines+%7C+full_stack+%7C+3d_web;%24+STATUS%3A+ONLINE+%7C+B.TECH+CSE+2027+%7C+OPEN+TO+BUILD;%24+echo+%22Building+practical+software+that+creates+impact%22" alt="Terminal"/>
