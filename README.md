@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/github-header.svg" alt="Peddi Sai Venkat Sumanth - AI Engineer | Software Developer" width="100%"/>
+</p>
+
 <div align="center">
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
