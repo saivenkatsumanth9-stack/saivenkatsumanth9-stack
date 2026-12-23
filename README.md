@@ -20,38 +20,7 @@
 
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/hdr-ecosystem.svg" width="100%" alt="02 // TECH_ECOSYSTEM"/>
-<img src="./assets/dashboard-stats.svg" width="100%" alt="Technology matrix"/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/TypeScript-050806?style=flat-square&logo=typescript&logoColor=00ff41" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Python-050806?style=flat-square&logo=python&logoColor=00ff41" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-050806?style=flat-square&logo=javascript&logoColor=00ff41" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Java-050806?style=flat-square&logo=openjdk&logoColor=00ff41" alt="Java"/>
-<img src="https://img.shields.io/badge/C++-050806?style=flat-square&logo=cplusplus&logoColor=00ff41" alt="C++"/>
-<img src="https://img.shields.io/badge/C%23-050806?style=flat-square&logo=dotnet&logoColor=00ff41" alt="C#"/>
-<img src="https://img.shields.io/badge/Dart-050806?style=flat-square&logo=dart&logoColor=00ff41" alt="Dart"/>
-<img src="https://img.shields.io/badge/SQL-050806?style=flat-square&logo=postgresql&logoColor=00ff41" alt="SQL"/>
-<img src="https://img.shields.io/badge/HTML5-050806?style=flat-square&logo=html5&logoColor=00ff41" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-050806?style=flat-square&logo=css&logoColor=00ff41" alt="CSS3"/>
-<br/>
-<img src="https://img.shields.io/badge/React_19-050806?style=flat-square&logo=react&logoColor=00ff41" alt="React 19"/>
-<img src="https://img.shields.io/badge/FastAPI-050806?style=flat-square&logo=fastapi&logoColor=00ff41" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Node.js-050806?style=flat-square&logo=nodedotjs&logoColor=00ff41" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Three.js-050806?style=flat-square&logo=threedotjs&logoColor=00ff41" alt="Three.js"/>
-<img src="https://img.shields.io/badge/Tailwind-050806?style=flat-square&logo=tailwindcss&logoColor=00ff41" alt="Tailwind"/>
-<img src="https://img.shields.io/badge/Vite-050806?style=flat-square&logo=vite&logoColor=00ff41" alt="Vite"/>
-<img src="https://img.shields.io/badge/LangChain-050806?style=flat-square&logo=langchain&logoColor=00ff41" alt="LangChain"/>
-<img src="https://img.shields.io/badge/MediaPipe-050806?style=flat-square&logo=mediapipe&logoColor=00ff41" alt="MediaPipe"/>
-<br/>
-<img src="https://img.shields.io/badge/AWS-050806?style=flat-square&logo=icloud&logoColor=00ff41" alt="AWS"/>
-<img src="https://img.shields.io/badge/Supabase-050806?style=flat-square&logo=supabase&logoColor=00ff41" alt="Supabase"/>
-<img src="https://img.shields.io/badge/MongoDB-050806?style=flat-square&logo=mongodb&logoColor=00ff41" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Vercel-050806?style=flat-square&logo=vercel&logoColor=00ff41" alt="Vercel"/>
-<img src="https://img.shields.io/badge/Unity-050806?style=flat-square&logo=unity&logoColor=00ff41" alt="Unity"/>
-<img src="https://img.shields.io/badge/Git-050806?style=flat-square&logo=git&logoColor=00ff41" alt="Git"/>
-
-</div>
+<img src="./assets/tech-orbit.svg" width="100%" alt="Orbiting tech ecosystem: languages, frameworks, AI, cloud and tools"/>
 
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/hdr-analytics.svg" width="100%" alt="03 // DATA_ANALYTICS"/>
