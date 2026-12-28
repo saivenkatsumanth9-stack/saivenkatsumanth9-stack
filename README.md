@@ -14,9 +14,7 @@
 
 </div>
 
-<img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
-<img src="./assets/hdr-about.svg" width="100%" alt="01 // IDENTITY_CORE"/>
-<img src="./assets/profile-banner.svg" width="100%" alt="Peddi Sai Venkat Sumanth, AI engineer and full-stack builder"/>
+
 
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/hdr-ecosystem.svg" width="100%" alt="02 // TECH_ECOSYSTEM"/>
