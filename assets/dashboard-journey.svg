@@ -1,112 +1,149 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 225" width="1280" height="225" role="img" aria-label="Developer Evolution Timeline">
 
-<defs>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;display=swap');
-text{font-family:'JetBrains Mono','Fira Code',monospace}
-@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes scan{0%{transform:translateY(-400px)}100%{transform:translateY(400px)}}
-@keyframes flow{0%{stroke-dashoffset:40}100%{stroke-dashoffset:0}}
-@keyframes dashDraw{0%{stroke-dashoffset:600}100%{stroke-dashoffset:0}}
-@keyframes nodePulse{0%,100%{r:3;opacity:.5}50%{r:4.8;opacity:1}}
-.pl{animation:pulse 3s ease-in-out infinite}
-.sc{animation:scan 9s linear infinite;opacity:.035}
-.flw{stroke-dasharray:6 6;animation:flow 2.5s linear infinite}
-.dd{stroke-dasharray:600;animation:dashDraw 3s ease-out forwards}
-.np{animation:nodePulse 2.6s ease-in-out infinite}
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
 </style>
-<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="shadow"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".65"/></filter>
-<linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#0f1511" stop-opacity=".88"/>
-  <stop offset="50%" stop-color="#080b09" stop-opacity=".92"/>
-  <stop offset="100%" stop-color="#0b100d" stop-opacity=".86"/>
-</linearGradient>
-<linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".35"/>
-  <stop offset="35%" stop-color="#ffffff" stop-opacity=".12"/>
-  <stop offset="70%" stop-color="#00ff41" stop-opacity=".08"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".28"/>
-</linearGradient>
-<linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity=".08"/>
-  <stop offset="45%" stop-color="#ffffff" stop-opacity=".02"/>
-  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".32"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".01"/>
-</linearGradient>
-<radialGradient id="ambient" cx="50%" cy="50%" r="55%">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".07"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
-</radialGradient>
+<defs>
+  <radialGradient id="bg" cx=".22" cy=".25" r="1.05">
+    <stop offset="0%" stop-color="#05201a"/>
+    <stop offset="55%" stop-color="#020d0b"/>
+    <stop offset="100%" stop-color="#000403"/>
+  </radialGradient>
+  <radialGradient id="hglow" cx=".78" cy=".5" r=".65">
+    <stop offset="0%" stop-color="#10b981" stop-opacity=".11"/>
+    <stop offset="55%" stop-color="#0e7490" stop-opacity=".05"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".85" fill="#0f3b2e"/>
+  </pattern>
+  <linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06221b" stop-opacity=".76"/>
+    <stop offset="55%" stop-color="#03120f" stop-opacity=".88"/>
+    <stop offset="100%" stop-color="#041517" stop-opacity=".80"/>
+  </linearGradient>
+  <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#22d3ee" stop-opacity=".22"/>
+    <stop offset="78%" stop-color="#a78bfa" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#34d399" stop-opacity=".34"/>
+  </linearGradient>
+  <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".09"/>
+    <stop offset="40%" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ecv" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="52%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="ec" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="100%" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".35"/>
+    <stop offset="60%" stop-color="#22d3ee" stop-opacity=".10"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".92"/>
+    <stop offset="100%" stop-color="#0e7490" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6ee7b7"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#34d399" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".55"/>
+  </filter>
 </defs>
 
-<rect width="1200" height="210" fill="#030303"/>
 
-<g filter="url(#shadow)">
-  <rect x="12" y="8" width="1176" height="194" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="13" y="9" width="1174" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="12" y="8" width="1176" height="194" rx="14" fill="url(#ambient)"/>
-  <line x1="26" y1="8.5" x2="1174" y2="8.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+  <rect width="1280" height="225" fill="url(#bg)"/>
+  <rect width="1280" height="225" fill="url(#dots)"/>
+  <rect width="1280" height="225" fill="url(#hglow)"/>
 
-<line x1="105" y1="64" x2="1095" y2="64" stroke="rgba(0,255,65,0.25)" stroke-width="2"/>
-<line x1="105" y1="64" x2="1095" y2="64" stroke="#00ff41" stroke-width="1.5" class="flw"/>
+  <g filter="url(#shadow)">
+    <rect x="12" y="10" width="1256" height="205" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="13" y="11" width="1254" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="30" y1="10.6" x2="1250" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M12,24 V14 Q12,10 16,10 H26"/>
+      <path d="M1254,10 H1264 Q1268,10 1268,14 V24"/>
+      <path d="M1268,201 V211 Q1268,215 1264,215 H1254"/>
+      <path d="M26,215 H16 Q12,215 12,211 V201"/>
+    </g>
+<line x1="115" y1="64" x2="1165" y2="64" stroke="#134e3a" stroke-width="3"/>
+<line x1="115" y1="64" x2="1165" y2="64" stroke="url(#ecv)" stroke-width="2" stroke-dasharray="8 6">
+  <animate attributeName="stroke-dashoffset" values="56;0" dur="3s" repeatCount="indefinite"/>
+</line>
 
-    <rect x="21" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="22" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="105" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="105" y1="70" x2="105" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="105" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2023</text>
-    <text x="105" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">FOUNDATION</text>
-    <text x="105" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">B.Tech CSE @ NNRES</text>
-    <text x="105" y="158" text-anchor="middle" font-size="8.5" fill="#888">C · Python · Core CS</text>
-    
-    <rect x="219" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="220" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="303" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="303" y1="70" x2="303" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="303" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2024</text>
-    <text x="303" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">ALGORITHMS</text>
-    <text x="303" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">80+ LeetCode Solved</text>
-    <text x="303" y="158" text-anchor="middle" font-size="8.5" fill="#888">Java · DSA · SQL</text>
-    
-    <rect x="417" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="418" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="501" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="501" y1="70" x2="501" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="501" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2025</text>
-    <text x="501" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">CLOUD &amp; CERTS</text>
-    <text x="501" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">AWS · MongoDB · CAD</text>
-    <text x="501" y="158" text-anchor="middle" font-size="8.5" fill="#888">First Repo Shipped</text>
-    
-    <rect x="615" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="616" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="699" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="699" y1="70" x2="699" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="699" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2026 H1</text>
-    <text x="699" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">INTERNSHIPS</text>
-    <text x="699" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">CodeSoft &amp; Prodigy</text>
-    <text x="699" y="158" text-anchor="middle" font-size="8.5" fill="#888">FinFlow · SmartCalc</text>
-    
-    <rect x="813" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="814" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="897" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="897" y1="70" x2="897" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="897" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2026 H2</text>
-    <text x="897" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">AI &amp; 3D APPS</text>
-    <text x="897" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">22 Repos · 54 Stars</text>
-    <text x="897" y="158" text-anchor="middle" font-size="8.5" fill="#888">BENEFITX · HandScape</text>
-    
-    <rect x="1011" y="96" width="168" height="92" rx="10" fill="rgba(12,16,13,0.85)" stroke="rgba(0,255,65,0.22)" stroke-width=".8"/>
-    <rect x="1012" y="97" width="166" height="22" rx="9" fill="rgba(255,255,255,0.035)"/>
-    <circle cx="1095" cy="64" r="6" fill="#030303" stroke="#00ff41" stroke-width="2.2" filter="url(#glow)"/>
-    <line x1="1095" y1="70" x2="1095" y2="96" stroke="rgba(0,255,65,0.35)" stroke-width="1"/>
-    <text x="1095" y="44" text-anchor="middle" font-size="10" fill="#00ff41" font-weight="800">2027</text>
-    <text x="1095" y="116" text-anchor="middle" font-size="8" fill="#00ff41" letter-spacing="1.2">TARGET</text>
-    <text x="1095" y="138" text-anchor="middle" font-size="10" fill="#efefef" font-weight="700">Production AI Eng</text>
-    <text x="1095" y="158" text-anchor="middle" font-size="8.5" fill="#888">Graduating Class 2027</text>
-    
+    <circle cx="115" cy="64" r="7" fill="#020d0b" stroke="#34d399" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="115" y1="71" x2="115" y2="96" stroke="#34d399" stroke-opacity=".5" stroke-width="1"/>
+    <text x="115" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#34d399">2023</text>
+    <rect x="25" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="26" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="115" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#34d399">FOUNDATION</text>
+    <text x="115" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">B.Tech CSE @ NNRES</text>
+    <text x="115" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">C · Python · Core CS</text>
+  
+    <circle cx="325" cy="64" r="7" fill="#020d0b" stroke="#2dd4bf" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="325" y1="71" x2="325" y2="96" stroke="#2dd4bf" stroke-opacity=".5" stroke-width="1"/>
+    <text x="325" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#2dd4bf">2024</text>
+    <rect x="235" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="236" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="325" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#2dd4bf">ALGORITHMS</text>
+    <text x="325" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">80+ LeetCode Solved</text>
+    <text x="325" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">Java · DSA · SQL</text>
+  
+    <circle cx="535" cy="64" r="7" fill="#020d0b" stroke="#22d3ee" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="535" y1="71" x2="535" y2="96" stroke="#22d3ee" stroke-opacity=".5" stroke-width="1"/>
+    <text x="535" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#22d3ee">2025</text>
+    <rect x="445" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="446" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="535" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#22d3ee">CLOUD &amp; CERTS</text>
+    <text x="535" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">AWS · MongoDB · CAD</text>
+    <text x="535" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">First Repo Shipped</text>
+  
+    <circle cx="745" cy="64" r="7" fill="#020d0b" stroke="#67e8f9" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="745" y1="71" x2="745" y2="96" stroke="#67e8f9" stroke-opacity=".5" stroke-width="1"/>
+    <text x="745" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#67e8f9">2026 H1</text>
+    <rect x="655" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="656" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="745" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#67e8f9">INTERNSHIPS</text>
+    <text x="745" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">CodeSoft &amp; Prodigy</text>
+    <text x="745" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">FinFlow · SmartCalc</text>
+  
+    <circle cx="955" cy="64" r="7" fill="#020d0b" stroke="#a78bfa" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="955" y1="71" x2="955" y2="96" stroke="#a78bfa" stroke-opacity=".5" stroke-width="1"/>
+    <text x="955" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#a78bfa">2026 H2</text>
+    <rect x="865" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="866" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="955" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#a78bfa">AI &amp; 3D APPS</text>
+    <text x="955" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">22 Repos · 54 Stars</text>
+    <text x="955" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">BENEFITX · HandScape</text>
+  
+    <circle cx="1165" cy="64" r="7" fill="#020d0b" stroke="#6ee7b7" stroke-width="2.4" filter="url(#gl)"/>
+    <line x1="1165" y1="71" x2="1165" y2="96" stroke="#6ee7b7" stroke-opacity=".5" stroke-width="1"/>
+    <text x="1165" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#6ee7b7">2027</text>
+    <rect x="1075" y="96" width="180" height="98" rx="10" fill="rgba(3,20,15,0.82)" stroke="#134e3a" stroke-width=".9"/>
+    <rect x="1076" y="97" width="178" height="22" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <text x="1165" y="114" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="1" fill="#6ee7b7">GRADUATION</text>
+    <text x="1165" y="140" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#f0fdf4">Production AI Eng</text>
+    <text x="1165" y="162" text-anchor="middle" class="mono" font-size="8.5" fill="#94a3b8">Class of 2027 Target</text>
+  
 </svg>

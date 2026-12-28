@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 255" width="1280" height="255" role="img" aria-label="Verified GitHub Telemetry and Achievements">
+
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
+</style>
+<defs>
+  <radialGradient id="bg" cx=".22" cy=".25" r="1.05">
+    <stop offset="0%" stop-color="#05201a"/>
+    <stop offset="55%" stop-color="#020d0b"/>
+    <stop offset="100%" stop-color="#000403"/>
+  </radialGradient>
+  <radialGradient id="hglow" cx=".78" cy=".5" r=".65">
+    <stop offset="0%" stop-color="#10b981" stop-opacity=".11"/>
+    <stop offset="55%" stop-color="#0e7490" stop-opacity=".05"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".85" fill="#0f3b2e"/>
+  </pattern>
+  <linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06221b" stop-opacity=".76"/>
+    <stop offset="55%" stop-color="#03120f" stop-opacity=".88"/>
+    <stop offset="100%" stop-color="#041517" stop-opacity=".80"/>
+  </linearGradient>
+  <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#22d3ee" stop-opacity=".22"/>
+    <stop offset="78%" stop-color="#a78bfa" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#34d399" stop-opacity=".34"/>
+  </linearGradient>
+  <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".09"/>
+    <stop offset="40%" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ecv" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="52%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="ec" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="100%" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".35"/>
+    <stop offset="60%" stop-color="#22d3ee" stop-opacity=".10"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".92"/>
+    <stop offset="100%" stop-color="#0e7490" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6ee7b7"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#34d399" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".55"/>
+  </filter>
+</defs>
+
+
+  <rect width="1280" height="255" fill="url(#bg)"/>
+  <rect width="1280" height="255" fill="url(#dots)"/>
+  <rect width="1280" height="255" fill="url(#hglow)"/>
+
+<!-- Left: Verified Telemetry Card -->
+
+  <g filter="url(#shadow)">
+    <rect x="12" y="10" width="564" height="235" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="13" y="11" width="562" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="30" y1="10.6" x2="558" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M12,24 V14 Q12,10 16,10 H26"/>
+      <path d="M562,10 H572 Q576,10 576,14 V24"/>
+      <path d="M576,231 V241 Q576,245 572,245 H562"/>
+      <path d="M26,245 H16 Q12,245 12,241 V231"/>
+    </g>
+<text x="36" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#34d399">TELEMETRY // GITHUB_CORE_STATS</text>
+<text x="36" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Verified Profile Telemetry</text>
+<circle cx="104" cy="156" r="56" fill="none" stroke="#0b2a20" stroke-width="7"/>
+<circle cx="104" cy="156" r="56" fill="none" stroke="url(#ecv)" stroke-width="7" stroke-dasharray="295 352" stroke-linecap="round" transform="rotate(-90 104 156)" filter="url(#gl)">
+  <animate attributeName="stroke-dasharray" values="200 352;305 352;200 352" dur="6s" repeatCount="indefinite"/>
+</circle>
+<text x="104" y="152" text-anchor="middle" class="mono" font-size="24" font-weight="800" fill="#f0fdf4">A+</text>
+<text x="104" y="172" text-anchor="middle" class="mono" font-size="8" fill="#34d399">BUILDER RANK</text>
+
+    <rect x="196" y="76" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="208" y="92" class="mono" font-size="7.8" fill="#64748b">TOTAL STARS ★</text>
+    <text x="208" y="110" class="mono" font-size="14" font-weight="800" fill="#34d399">54</text>
+  
+    <rect x="380" y="76" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="392" y="92" class="mono" font-size="7.8" fill="#64748b">YEAR CONTRIBS</text>
+    <text x="392" y="110" class="mono" font-size="14" font-weight="800" fill="#22d3ee">102</text>
+  
+    <rect x="196" y="130" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="208" y="146" class="mono" font-size="7.8" fill="#64748b">PUBLIC REPOS</text>
+    <text x="208" y="164" class="mono" font-size="14" font-weight="800" fill="#6ee7b7">22</text>
+  
+    <rect x="380" y="130" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="392" y="146" class="mono" font-size="7.8" fill="#64748b">FORKS / FOLLOWERS</text>
+    <text x="392" y="164" class="mono" font-size="14" font-weight="800" fill="#a78bfa">4 / 4</text>
+  
+    <rect x="196" y="184" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="208" y="200" class="mono" font-size="7.8" fill="#64748b">DETECTED LANGS</text>
+    <text x="208" y="218" class="mono" font-size="14" font-weight="800" fill="#67e8f9">14</text>
+  
+    <rect x="380" y="184" width="172" height="44" rx="8" fill="#03140f" stroke="#134e3a" stroke-width=".8"/>
+    <text x="392" y="200" class="mono" font-size="7.8" fill="#64748b">PEAK STREAK</text>
+    <text x="392" y="218" class="mono" font-size="14" font-weight="800" fill="#34d399">3 DAYS</text>
+  
+
+<!-- Right: Unlocked Engineering Trophies -->
+
+  <g filter="url(#shadow)">
+    <rect x="592" y="10" width="676" height="235" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="593" y="11" width="674" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="610" y1="10.6" x2="1250" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M592,24 V14 Q592,10 596,10 H606"/>
+      <path d="M1254,10 H1264 Q1268,10 1268,14 V24"/>
+      <path d="M1268,231 V241 Q1268,245 1264,245 H1254"/>
+      <path d="M606,245 H596 Q592,245 592,241 V231"/>
+    </g>
+<text x="612" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#a78bfa">ACHIEVEMENTS // VERIFIED_MILESTONES</text>
+<text x="612" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Engineering Trophy Vault</text>
+
+    <rect x="610" y="78" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#34d399" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="611" y="79" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="634,100 644,106 644,118 634,124 624,118 624,106" fill="none" stroke="#34d399" stroke-width="1.4"/>
+    <circle cx="634" cy="112" r="3.5" fill="#34d399" filter="url(#gl)"/>
+    <text x="654" y="103" class="mono" font-size="8" font-weight="700" fill="#34d399">POLYGLOT_14</text>
+    <text x="654" y="119" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">14 Languages</text>
+    <text x="654" y="134" class="mono" font-size="8" fill="#94a3b8">3.28 MB Source</text>
+  
+    <rect x="824" y="78" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#22d3ee" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="825" y="79" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="848,100 858,106 858,118 848,124 838,118 838,106" fill="none" stroke="#22d3ee" stroke-width="1.4"/>
+    <circle cx="848" cy="112" r="3.5" fill="#22d3ee" filter="url(#gl)"/>
+    <text x="868" y="103" class="mono" font-size="8" font-weight="700" fill="#22d3ee">AI_ARCHITECT</text>
+    <text x="868" y="119" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">12 AI / ML Repos</text>
+    <text x="868" y="134" class="mono" font-size="8" fill="#94a3b8">ReAct · RAG · CV</text>
+  
+    <rect x="1038" y="78" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#a78bfa" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="1039" y="79" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="1062,100 1072,106 1072,118 1062,124 1052,118 1052,106" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
+    <circle cx="1062" cy="112" r="3.5" fill="#a78bfa" filter="url(#gl)"/>
+    <text x="1082" y="103" class="mono" font-size="8" font-weight="700" fill="#a78bfa">STARGAZER_50</text>
+    <text x="1082" y="119" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">54 Total Stars</text>
+    <text x="1082" y="134" class="mono" font-size="8" fill="#94a3b8">Community Verified</text>
+  
+    <rect x="610" y="158" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#6ee7b7" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="611" y="159" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="634,180 644,186 644,198 634,204 624,198 624,186" fill="none" stroke="#6ee7b7" stroke-width="1.4"/>
+    <circle cx="634" cy="192" r="3.5" fill="#6ee7b7" filter="url(#gl)"/>
+    <text x="654" y="183" class="mono" font-size="8" font-weight="700" fill="#6ee7b7">SHIP_ACTIVE</text>
+    <text x="654" y="199" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">102 Contribs/Yr</text>
+    <text x="654" y="214" class="mono" font-size="8" fill="#94a3b8">25 Active Days</text>
+  
+    <rect x="824" y="158" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#67e8f9" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="825" y="159" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="848,180 858,186 858,198 848,204 838,198 838,186" fill="none" stroke="#67e8f9" stroke-width="1.4"/>
+    <circle cx="848" cy="192" r="3.5" fill="#67e8f9" filter="url(#gl)"/>
+    <text x="868" y="183" class="mono" font-size="8" font-weight="700" fill="#67e8f9">PROD_DEPLOY</text>
+    <text x="868" y="199" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">Live Vercel Apps</text>
+    <text x="868" y="214" class="mono" font-size="8" fill="#94a3b8">BENEFITX · Portfolio</text>
+  
+    <rect x="1038" y="158" width="202" height="68" rx="10" fill="rgba(3,20,15,0.82)" stroke="#c4b5fd" stroke-opacity=".35" stroke-width=".9"/>
+    <rect x="1039" y="159" width="200" height="18" rx="9" fill="rgba(255,255,255,0.03)"/>
+    <polygon points="1062,180 1072,186 1072,198 1062,204 1052,198 1052,186" fill="none" stroke="#c4b5fd" stroke-width="1.4"/>
+    <circle cx="1062" cy="192" r="3.5" fill="#c4b5fd" filter="url(#gl)"/>
+    <text x="1082" y="183" class="mono" font-size="8" font-weight="700" fill="#c4b5fd">CREDENTIALED</text>
+    <text x="1082" y="199" class="sans" font-size="11.5" font-weight="700" fill="#f0fdf4">10+ Certs &amp; CAD</text>
+    <text x="1082" y="214" class="mono" font-size="8" fill="#94a3b8">AWS · Mongo · Google</text>
+  
+</svg>

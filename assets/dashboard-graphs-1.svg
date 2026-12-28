@@ -1,135 +1,225 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 365" width="1280" height="365" role="img" aria-label="Codebase Sunburst, Engineering Radar and Repository Velocity">
 
-<defs>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;display=swap');
-text{font-family:'JetBrains Mono','Fira Code',monospace}
-@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes scan{0%{transform:translateY(-400px)}100%{transform:translateY(400px)}}
-@keyframes flow{0%{stroke-dashoffset:40}100%{stroke-dashoffset:0}}
-@keyframes dashDraw{0%{stroke-dashoffset:600}100%{stroke-dashoffset:0}}
-@keyframes nodePulse{0%,100%{r:3;opacity:.5}50%{r:4.8;opacity:1}}
-.pl{animation:pulse 3s ease-in-out infinite}
-.sc{animation:scan 9s linear infinite;opacity:.035}
-.flw{stroke-dasharray:6 6;animation:flow 2.5s linear infinite}
-.dd{stroke-dasharray:600;animation:dashDraw 3s ease-out forwards}
-.np{animation:nodePulse 2.6s ease-in-out infinite}
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
 </style>
-<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="shadow"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".65"/></filter>
-<linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#0f1511" stop-opacity=".88"/>
-  <stop offset="50%" stop-color="#080b09" stop-opacity=".92"/>
-  <stop offset="100%" stop-color="#0b100d" stop-opacity=".86"/>
-</linearGradient>
-<linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".35"/>
-  <stop offset="35%" stop-color="#ffffff" stop-opacity=".12"/>
-  <stop offset="70%" stop-color="#00ff41" stop-opacity=".08"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".28"/>
-</linearGradient>
-<linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity=".08"/>
-  <stop offset="45%" stop-color="#ffffff" stop-opacity=".02"/>
-  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".32"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".01"/>
-</linearGradient>
-<radialGradient id="ambient" cx="50%" cy="50%" r="55%">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".07"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
-</radialGradient>
+<defs>
+  <radialGradient id="bg" cx=".22" cy=".25" r="1.05">
+    <stop offset="0%" stop-color="#05201a"/>
+    <stop offset="55%" stop-color="#020d0b"/>
+    <stop offset="100%" stop-color="#000403"/>
+  </radialGradient>
+  <radialGradient id="hglow" cx=".78" cy=".5" r=".65">
+    <stop offset="0%" stop-color="#10b981" stop-opacity=".11"/>
+    <stop offset="55%" stop-color="#0e7490" stop-opacity=".05"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".85" fill="#0f3b2e"/>
+  </pattern>
+  <linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06221b" stop-opacity=".76"/>
+    <stop offset="55%" stop-color="#03120f" stop-opacity=".88"/>
+    <stop offset="100%" stop-color="#041517" stop-opacity=".80"/>
+  </linearGradient>
+  <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#22d3ee" stop-opacity=".22"/>
+    <stop offset="78%" stop-color="#a78bfa" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#34d399" stop-opacity=".34"/>
+  </linearGradient>
+  <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".09"/>
+    <stop offset="40%" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ecv" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="52%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="ec" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="100%" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".35"/>
+    <stop offset="60%" stop-color="#22d3ee" stop-opacity=".10"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".92"/>
+    <stop offset="100%" stop-color="#0e7490" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6ee7b7"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#34d399" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".55"/>
+  </filter>
 </defs>
 
-<rect width="1200" height="320" fill="#030303"/>
-<rect x="0" y="0" width="1200" height="2" fill="#00ff41" class="sc"/>
 
-<!-- Card 1: Language Donut -->
+  <rect width="1280" height="365" fill="url(#bg)"/>
+  <rect width="1280" height="365" fill="url(#dots)"/>
+  <rect width="1280" height="365" fill="url(#hglow)"/>
 
-<g filter="url(#shadow)">
-  <rect x="12" y="10" width="376" height="300" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="13" y="11" width="374" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="12" y="10" width="376" height="300" rx="14" fill="url(#ambient)"/>
-  <line x1="26" y1="10.5" x2="374" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+<!-- Panel 1: Dual-Ring Language Sunburst -->
 
-<text x="32" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">GRAPH_01 // LANGUAGE_DONUT</text>
-<text x="32" y="56" font-size="13" fill="#efefef" font-weight="700">Codebase Distribution</text>
-<text x="32" y="72" font-size="8.5" fill="#738c79">Real byte share across 22 repositories</text>
-<circle cx="125" cy="195" r="82" fill="none" stroke="rgba(0,255,65,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
-<path d="M 125.00 119.00 A 76 76 0 1 1 54.22 222.68 L 80.30 212.48 A 48 48 0 1 0 125.00 147.00 Z" fill="#00ff41" opacity="0.9"/><path d="M 53.66 221.19 A 76 76 0 0 1 51.59 175.33 L 78.64 182.58 A 48 48 0 0 0 79.94 211.54 Z" fill="#22d35e" opacity="0.9"/><path d="M 52.02 173.80 A 76 76 0 0 1 70.15 142.40 L 90.36 161.78 A 48 48 0 0 0 78.91 181.61 Z" fill="#10a347" opacity="0.9"/><path d="M 71.26 141.26 A 76 76 0 0 1 89.09 128.02 L 102.32 152.70 A 48 48 0 0 0 91.06 161.06 Z" fill="#0c7a35" opacity="0.9"/><path d="M 90.50 127.28 A 76 76 0 0 1 103.64 122.06 L 111.51 148.93 A 48 48 0 0 0 103.21 152.23 Z" fill="#7dff9e" opacity="0.9"/><path d="M 105.18 121.63 A 76 76 0 0 1 123.41 119.02 L 123.99 147.01 A 48 48 0 0 0 112.48 148.66 Z" fill="#4a6651" opacity="0.9"/>
-<circle cx="125" cy="195" r="44" fill="rgba(5,8,6,0.9)" stroke="rgba(0,255,65,0.2)" stroke-width="1"/>
-<text x="125" y="191" text-anchor="middle" font-size="16" fill="#00ff41" font-weight="800">3.29 MB</text>
-<text x="125" y="207" text-anchor="middle" font-size="7.5" fill="#888">14 LANGUAGES</text>
+  <g filter="url(#shadow)">
+    <rect x="12" y="10" width="404" height="345" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="13" y="11" width="402" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="30" y1="10.6" x2="398" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M12,24 V14 Q12,10 16,10 H26"/>
+      <path d="M402,10 H412 Q416,10 416,14 V24"/>
+      <path d="M416,341 V351 Q416,355 412,355 H402"/>
+      <path d="M26,355 H16 Q12,355 12,351 V341"/>
+    </g>
+<text x="34" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#34d399">GRAPH_01 // DUAL-RING_SUNBURST</text>
+<text x="34" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Language &amp; Layer Distribution</text>
+<text x="34" y="74" class="mono" font-size="8.5" fill="#64748b">Outer: Top Languages · Inner: Domain Layer</text>
+<circle cx="128" cy="218" r="96" fill="none" stroke="#134e3a" stroke-dasharray="4 6">
+  <animateTransform attributeName="transform" type="rotate" values="0 128 218;360 128 218" dur="28s" repeatCount="indefinite"/>
+</circle>
+<path d="M 128.00 130.00 A 88 88 0 1 1 46.32 250.75 L 72.31 240.33 A 60 60 0 1 0 128.00 158.00 Z" fill="#34d399" opacity="0.92"/><path d="M 45.33 248.17 A 88 88 0 0 1 42.82 195.88 L 69.93 202.92 A 60 60 0 0 0 71.64 238.57 Z" fill="#2dd4bf" opacity="0.92"/><path d="M 43.56 193.22 A 88 88 0 0 1 64.20 157.39 L 84.50 176.67 A 60 60 0 0 0 70.43 201.10 Z" fill="#22d3ee" opacity="0.92"/><path d="M 66.14 155.41 A 88 88 0 0 1 86.27 140.52 L 99.55 165.17 A 60 60 0 0 0 85.82 175.33 Z" fill="#67e8f9" opacity="0.92"/><path d="M 88.73 139.25 A 88 88 0 0 1 103.37 133.52 L 111.21 160.40 A 60 60 0 0 0 101.22 164.31 Z" fill="#a78bfa" opacity="0.92"/><path d="M 106.04 132.78 A 88 88 0 0 1 125.24 130.04 L 126.12 158.03 A 60 60 0 0 0 113.03 159.90 Z" fill="#6ee7b7" opacity="0.92"/>
+<path d="M 128.00 163.00 A 55 55 0 1 1 91.13 177.19 L 100.51 187.58 A 41 41 0 1 0 128.00 177.00 Z" fill="#10b981" opacity="0.72"/><path d="M 92.94 175.62 A 55 55 0 0 1 110.69 165.79 L 115.10 179.08 A 41 41 0 0 0 101.87 186.41 Z" fill="#0e7490" opacity="0.72"/><path d="M 112.99 165.09 A 55 55 0 0 1 125.60 163.05 L 126.21 177.04 A 41 41 0 0 0 116.81 178.56 Z" fill="#8b5cf6" opacity="0.72"/>
+<circle cx="128" cy="218" r="36" fill="#020d0b" stroke="#22d3ee" stroke-opacity=".45" stroke-width="1"/>
+<text x="128" y="215" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#34d399">3.28 MB</text>
+<text x="128" y="230" text-anchor="middle" class="mono" font-size="7.5" fill="#94a3b8">14 LANGS</text>
 
-    <rect x="225" y="128" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="137.5" r="3.5" fill="#00ff41"/>
-    <text x="246" y="140.5" font-size="8.5" fill="#d8d8d8">TypeScript</text>
-    <text x="357" y="140.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">69.4%</text>
-    
-    <rect x="225" y="152" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="161.5" r="3.5" fill="#22d35e"/>
-    <text x="246" y="164.5" font-size="8.5" fill="#d8d8d8">JavaScript</text>
-    <text x="357" y="164.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">10.1%</text>
-    
-    <rect x="225" y="176" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="185.5" r="3.5" fill="#10a347"/>
-    <text x="246" y="188.5" font-size="8.5" fill="#d8d8d8">HTML</text>
-    <text x="357" y="188.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">8.0%</text>
-    
-    <rect x="225" y="200" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="209.5" r="3.5" fill="#0c7a35"/>
-    <text x="246" y="212.5" font-size="8.5" fill="#d8d8d8">Dart</text>
-    <text x="357" y="212.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">5.0%</text>
-    
-    <rect x="225" y="224" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="233.5" r="3.5" fill="#7dff9e"/>
-    <text x="246" y="236.5" font-size="8.5" fill="#d8d8d8">Python</text>
-    <text x="357" y="236.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">3.3%</text>
-    
-    <rect x="225" y="248" width="140" height="19" rx="4" fill="rgba(255,255,255,0.025)" stroke="rgba(0,255,65,0.12)" stroke-width=".6"/>
-    <circle cx="236" cy="257.5" r="3.5" fill="#4a6651"/>
-    <text x="246" y="260.5" font-size="8.5" fill="#d8d8d8">CSS &amp; SQL &amp; C++</text>
-    <text x="357" y="260.5" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">4.2%</text>
-    
+    <rect x="234" y="136" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="147" r="3.8" fill="#34d399"/>
+    <text x="256" y="150" class="mono" font-size="8.2" fill="#e2e8f0">TypeScript</text>
+    <text x="392" y="150" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#34d399">69.4%</text>
+  
+    <rect x="234" y="164" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="175" r="3.8" fill="#2dd4bf"/>
+    <text x="256" y="178" class="mono" font-size="8.2" fill="#e2e8f0">JavaScript</text>
+    <text x="392" y="178" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#2dd4bf">10.1%</text>
+  
+    <rect x="234" y="192" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="203" r="3.8" fill="#22d3ee"/>
+    <text x="256" y="206" class="mono" font-size="8.2" fill="#e2e8f0">HTML</text>
+    <text x="392" y="206" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#22d3ee">8.0%</text>
+  
+    <rect x="234" y="220" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="231" r="3.8" fill="#67e8f9"/>
+    <text x="256" y="234" class="mono" font-size="8.2" fill="#e2e8f0">Dart</text>
+    <text x="392" y="234" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#67e8f9">5.0%</text>
+  
+    <rect x="234" y="248" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="259" r="3.8" fill="#a78bfa"/>
+    <text x="256" y="262" class="mono" font-size="8.2" fill="#e2e8f0">Python</text>
+    <text x="392" y="262" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#a78bfa">3.3%</text>
+  
+    <rect x="234" y="276" width="166" height="22" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <circle cx="246" cy="287" r="3.8" fill="#6ee7b7"/>
+    <text x="256" y="290" class="mono" font-size="8.2" fill="#e2e8f0">CSS / SQL / …</text>
+    <text x="392" y="290" text-anchor="end" class="mono" font-size="8.5" font-weight="700" fill="#6ee7b7">4.0%</text>
+  
+<text x="234" y="328" class="mono" font-size="8" fill="#67e8f9">Inner: Web 89.0% · Sys 6.6% · AI/SQL 4.4%</text>
 
-<!-- Card 2: Skill Radar -->
+<!-- Panel 2: Dual-Layer Radar -->
 
-<g filter="url(#shadow)">
-  <rect x="408" y="10" width="384" height="300" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="409" y="11" width="382" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="408" y="10" width="384" height="300" rx="14" fill="url(#ambient)"/>
-  <line x1="422" y1="10.5" x2="778" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+  <g filter="url(#shadow)">
+    <rect x="432" y="10" width="416" height="345" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="433" y="11" width="414" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="450" y1="10.6" x2="830" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M432,24 V14 Q432,10 436,10 H446"/>
+      <path d="M834,10 H844 Q848,10 848,14 V24"/>
+      <path d="M848,341 V351 Q848,355 844,355 H834"/>
+      <path d="M446,355 H436 Q432,355 432,351 V341"/>
+    </g>
+<text x="454" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#22d3ee">GRAPH_02 // CAPABILITY_RADAR</text>
+<text x="454" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Engineering Domain Matrix</text>
+<text x="454" y="74" class="mono" font-size="8.5" fill="#64748b">Solid: Current Profile · Dashed: 2027 Target</text>
+<polygon points="640.0,202.5 658.6,213.3 658.6,234.8 640.0,245.5 621.4,234.8 621.4,213.3" fill="none" stroke="#134e3a" stroke-opacity="0.7" stroke-width=".9"/><polygon points="640.0,181.0 677.2,202.5 677.2,245.5 640.0,267.0 602.8,245.5 602.8,202.5" fill="none" stroke="#134e3a" stroke-opacity="0.7" stroke-width=".9"/><polygon points="640.0,159.5 695.9,191.8 695.9,256.3 640.0,288.5 584.1,256.3 584.1,191.8" fill="none" stroke="#134e3a" stroke-opacity="0.7" stroke-width=".9"/><polygon points="640.0,138.0 714.5,181.0 714.5,267.0 640.0,310.0 565.5,267.0 565.5,181.0" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width=".9"/>
+<line x1="640" y1="224" x2="640.0" y2="138.0" stroke="#134e3a" stroke-width=".85"/><line x1="640" y1="224" x2="714.5" y2="181.0" stroke="#134e3a" stroke-width=".85"/><line x1="640" y1="224" x2="714.5" y2="267.0" stroke="#134e3a" stroke-width=".85"/><line x1="640" y1="224" x2="640.0" y2="310.0" stroke="#134e3a" stroke-width=".85"/><line x1="640" y1="224" x2="565.5" y2="267.0" stroke="#134e3a" stroke-width=".85"/><line x1="640" y1="224" x2="565.5" y2="181.0" stroke="#134e3a" stroke-width=".85"/>
+<polygon points="640.0,139.7 713.0,181.9 710.8,264.9 640.0,301.4 571.5,263.6 574.5,186.2" fill="rgba(167,139,250,0.06)" stroke="#a78bfa" stroke-width="1.2" stroke-dasharray="4 4" opacity=".8"/>
+<polygon points="640.0,144.9 710.8,183.2 704.1,261.0 640.0,291.1 580.4,258.4 583.4,191.3" fill="rgba(52,211,153,0.18)" stroke="url(#ec)" stroke-width="2" filter="url(#gl)"/>
+<circle cx="640.0" cy="144.9" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+  </circle><circle cx="710.8" cy="183.2" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+  </circle><circle cx="704.1" cy="261.0" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+  </circle><circle cx="640.0" cy="291.1" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="1.2s" repeatCount="indefinite"/>
+  </circle><circle cx="580.4" cy="258.4" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="1.6s" repeatCount="indefinite"/>
+  </circle><circle cx="583.4" cy="191.3" r="4" fill="#34d399" filter="url(#gl)">
+    <animate attributeName="r" values="3.2;5;3.2" dur="2.8s" begin="2.0s" repeatCount="indefinite"/>
+  </circle>
+<text x="640.0" y="119.0" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">AI / Agents</text><text x="640.0" y="130.0" text-anchor="middle" class="mono" font-size="8" fill="#34d399">92%</text><text x="729.0" y="172.0" text-anchor="start" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">Full-Stack</text><text x="729.0" y="183.0" text-anchor="start" class="mono" font-size="8" fill="#34d399">95%</text><text x="729.0" y="278.0" text-anchor="start" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">ML / Vision</text><text x="729.0" y="289.0" text-anchor="start" class="mono" font-size="8" fill="#34d399">86%</text><text x="640.0" y="331.0" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">Cloud / DB</text><text x="640.0" y="342.0" text-anchor="middle" class="mono" font-size="8" fill="#34d399">78%</text><text x="551.0" y="278.0" text-anchor="end" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">DSA / Core</text><text x="551.0" y="289.0" text-anchor="end" class="mono" font-size="8" fill="#34d399">80%</text><text x="551.0" y="172.0" text-anchor="end" class="mono" font-size="8.8" font-weight="700" fill="#e2e8f0">3D / Game</text><text x="551.0" y="183.0" text-anchor="end" class="mono" font-size="8" fill="#34d399">76%</text>
 
-<text x="428" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">GRAPH_02 // CAPABILITY_RADAR</text>
-<text x="428" y="56" font-size="13" fill="#efefef" font-weight="700">Engineering Domain Matrix</text>
-<text x="428" y="72" font-size="8.5" fill="#738c79">Project &amp; certification footprint</text>
-<polygon points="600.0,176.5 616.9,186.2 616.9,205.8 600.0,215.5 583.1,205.8 583.1,186.2" fill="none" stroke="rgba(0,255,65,0.08)" stroke-width="0.8"/><polygon points="600.0,157.0 633.8,176.5 633.8,215.5 600.0,235.0 566.2,215.5 566.2,176.5" fill="none" stroke="rgba(0,255,65,0.08)" stroke-width="0.8"/><polygon points="600.0,137.5 650.7,166.8 650.7,225.2 600.0,254.5 549.3,225.2 549.3,166.8" fill="none" stroke="rgba(0,255,65,0.08)" stroke-width="0.8"/><polygon points="600.0,118.0 667.5,157.0 667.5,235.0 600.0,274.0 532.5,235.0 532.5,157.0" fill="none" stroke="rgba(0,255,65,0.22)" stroke-width="0.8"/>
-<line x1="600" y1="196" x2="600.0" y2="118.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/><line x1="600" y1="196" x2="667.5" y2="157.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/><line x1="600" y1="196" x2="667.5" y2="235.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/><line x1="600" y1="196" x2="600.0" y2="274.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/><line x1="600" y1="196" x2="532.5" y2="235.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/><line x1="600" y1="196" x2="532.5" y2="157.0" stroke="rgba(0,255,65,0.14)" stroke-width="0.7"/>
-<polygon points="600.0,124.2 664.2,159.0 658.1,229.5 600.0,256.8 546.0,227.2 550.0,167.1" fill="rgba(0,255,65,0.16)" stroke="#00ff41" stroke-width="1.8" filter="url(#glow)"/>
-<circle cx="600.0" cy="124.2" r="3.5" fill="#00ff41" class="np" style="animation-delay:0.00s" filter="url(#glow)"/><circle cx="664.2" cy="159.0" r="3.5" fill="#00ff41" class="np" style="animation-delay:0.35s" filter="url(#glow)"/><circle cx="658.1" cy="229.5" r="3.5" fill="#00ff41" class="np" style="animation-delay:0.70s" filter="url(#glow)"/><circle cx="600.0" cy="256.8" r="3.5" fill="#00ff41" class="np" style="animation-delay:1.05s" filter="url(#glow)"/><circle cx="546.0" cy="227.2" r="3.5" fill="#00ff41" class="np" style="animation-delay:1.40s" filter="url(#glow)"/><circle cx="550.0" cy="167.1" r="3.5" fill="#00ff41" class="np" style="animation-delay:1.75s" filter="url(#glow)"/>
-<text x="600.0" y="103.0" text-anchor="middle" font-size="8.5" fill="#cfcfcf" font-weight="600">AI / Agents</text><text x="682.3" y="151.0" text-anchor="start" font-size="8.5" fill="#cfcfcf" font-weight="600">Full-Stack</text><text x="682.3" y="247.0" text-anchor="start" font-size="8.5" fill="#cfcfcf" font-weight="600">ML / Vision</text><text x="600.0" y="295.0" text-anchor="middle" font-size="8.5" fill="#cfcfcf" font-weight="600">Cloud / DB</text><text x="517.7" y="247.0" text-anchor="end" font-size="8.5" fill="#cfcfcf" font-weight="600">DSA / Core</text><text x="517.7" y="151.0" text-anchor="end" font-size="8.5" fill="#cfcfcf" font-weight="600">3D / Game</text>
+<!-- Panel 3: Smooth Growth Spline -->
 
-<!-- Card 3: Repo Growth Trajectory -->
+  <g filter="url(#shadow)">
+    <rect x="864" y="10" width="404" height="345" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="865" y="11" width="402" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="882" y1="10.6" x2="1250" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M864,24 V14 Q864,10 868,10 H878"/>
+      <path d="M1254,10 H1264 Q1268,10 1268,14 V24"/>
+      <path d="M1268,341 V351 Q1268,355 1264,355 H1254"/>
+      <path d="M878,355 H868 Q864,355 864,351 V341"/>
+    </g>
+<text x="886" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#a78bfa">GRAPH_03 // GROWTH_TRAJECTORY</text>
+<text x="886" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Repository Scaling Curve</text>
+<text x="886" y="74" class="mono" font-size="8.5" fill="#64748b">Sep 2025 → Dec 2026 (22 repos · 54 ★)</text>
+<line x1="900" y1="296" x2="1238" y2="296" stroke="#134e3a" stroke-width="1.1"/>
+<line x1="900" y1="213.5" x2="1238" y2="213.5" stroke="#0f3b2e" stroke-dasharray="4 4"/>
+<line x1="900" y1="131.0" x2="1238" y2="131.0" stroke="#0f3b2e" stroke-dasharray="4 4"/>
+<text x="892" y="299" text-anchor="end" class="mono" font-size="8" fill="#64748b">0</text>
+<text x="892" y="216.5" text-anchor="end" class="mono" font-size="8" fill="#64748b">12</text>
+<text x="892" y="134.0" text-anchor="end" class="mono" font-size="8" fill="#64748b">24</text>
+<path d="M 900.0,289.1 C 933.8,289.1 933.8,254.8 967.6,254.8 C 1001.4,254.8 1001.4,247.9 1035.2,247.9 C 1069.0,247.9 1069.0,165.4 1102.8,165.4 C 1136.6,165.4 1136.6,144.8 1170.4,144.8 C 1204.2,144.8 1204.2,144.8 1238.0,144.8 L 1238.0,296 L 900.0,296 Z" fill="url(#areaGrad)"/>
+<path d="M 900.0,289.1 C 933.8,289.1 933.8,254.8 967.6,254.8 C 1001.4,254.8 1001.4,247.9 1035.2,247.9 C 1069.0,247.9 1069.0,165.4 1102.8,165.4 C 1136.6,165.4 1136.6,144.8 1170.4,144.8 C 1204.2,144.8 1204.2,144.8 1238.0,144.8" fill="none" stroke="url(#ecv)" stroke-width="2.6" filter="url(#gl)"/>
+<circle r="3.6" fill="#a7f3d0" filter="url(#gl)">
+  <animateMotion dur="4.5s" repeatCount="indefinite" path="M 900.0,289.1 C 933.8,289.1 933.8,254.8 967.6,254.8 C 1001.4,254.8 1001.4,247.9 1035.2,247.9 C 1069.0,247.9 1069.0,165.4 1102.8,165.4 C 1136.6,165.4 1136.6,144.8 1170.4,144.8 C 1204.2,144.8 1204.2,144.8 1238.0,144.8"/>
+</circle>
 
-<g filter="url(#shadow)">
-  <rect x="812" y="10" width="376" height="300" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="813" y="11" width="374" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="812" y="10" width="376" height="300" rx="14" fill="url(#ambient)"/>
-  <line x1="826" y1="10.5" x2="1174" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+  <circle cx="900.0" cy="289.1" r="4.5" fill="#020d0b" stroke="#34d399" stroke-width="2" filter="url(#gl)"/>
+  <text x="900.0" y="278.1" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7">1</text>
+  <text x="900.0" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Sep 25</text>
 
-<text x="832" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">GRAPH_03 // GROWTH_TRAJECTORY</text>
-<text x="832" y="56" font-size="13" fill="#efefef" font-weight="700">Cumulative Repository Growth</text>
-<text x="832" y="72" font-size="8.5" fill="#738c79">Sep 2025 → Nov 2026 (22 repos · 54 ★)</text>
-<line x1="846" y1="265" x2="1156" y2="265" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-<line x1="846" y1="192.5" x2="1156" y2="192.5" stroke="rgba(0,255,65,0.08)" stroke-width=".7" stroke-dasharray="4 4"/>
-<line x1="846" y1="120" x2="1156" y2="120" stroke="rgba(0,255,65,0.08)" stroke-width=".7" stroke-dasharray="4 4"/>
-<polygon points="846.0,265 846.0,259.0 908.0,228.8 970.0,222.7 1032.0,150.2 1094.0,132.1 1156.0,132.1 1156.0,265" fill="url(#areaGrad)"/>
-<polyline points="846.0,259.0 908.0,228.8 970.0,222.7 1032.0,150.2 1094.0,132.1 1156.0,132.1" fill="none" stroke="#00ff41" stroke-width="2.2" class="dd" filter="url(#glow)"/>
-<circle cx="846.0" cy="259.0" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="846.0" y="249.0" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">1</text><circle cx="908.0" cy="228.8" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="908.0" y="218.8" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">6</text><circle cx="970.0" cy="222.7" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="970.0" y="212.7" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">7</text><circle cx="1032.0" cy="150.2" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="1032.0" y="140.2" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">19</text><circle cx="1094.0" cy="132.1" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="1094.0" y="122.1" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">22</text><circle cx="1156.0" cy="132.1" r="4" fill="#030303" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/><text x="1156.0" y="122.1" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">22</text>
-<text x="846.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Sep '25</text><text x="908.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Jun '26</text><text x="970.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Jul '26</text><text x="1032.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Aug '26</text><text x="1094.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Sep '26</text><text x="1156.0" y="281" text-anchor="middle" font-size="7.5" fill="#777">Nov '26</text>
+  <circle cx="967.6" cy="254.8" r="4.5" fill="#020d0b" stroke="#34d399" stroke-width="2" filter="url(#gl)"/>
+  <text x="967.6" y="243.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7">6</text>
+  <text x="967.6" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Jun 26</text>
+
+  <circle cx="1035.2" cy="247.9" r="4.5" fill="#020d0b" stroke="#34d399" stroke-width="2" filter="url(#gl)"/>
+  <text x="1035.2" y="236.9" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7">7</text>
+  <text x="1035.2" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Jul 26</text>
+
+  <circle cx="1102.8" cy="165.4" r="4.5" fill="#020d0b" stroke="#22d3ee" stroke-width="2" filter="url(#gl)"/>
+  <text x="1102.8" y="154.4" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7">19</text>
+  <text x="1102.8" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Aug 26</text>
+
+  <circle cx="1170.4" cy="144.8" r="4.5" fill="#020d0b" stroke="#22d3ee" stroke-width="2" filter="url(#gl)"/>
+  <text x="1170.4" y="133.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6ee7b7">22</text>
+  <text x="1170.4" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Sep 26</text>
+
+  <circle cx="1238.0" cy="144.8" r="4.5" fill="#020d0b" stroke="#22d3ee" stroke-width="2" filter="url(#gl)"/>
+  <text x="1238.0" y="133.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#a78bfa">22</text>
+  <text x="1238.0" y="314" text-anchor="middle" class="mono" font-size="8" fill="#64748b">Dec 26</text>
+
+<rect x="888" y="325" width="356" height="18" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+<text x="1066" y="337" text-anchor="middle" class="mono" font-size="8" fill="#6ee7b7">PEAK EXPANSION: AUG 2026 (+12 ML/Full-Stack Repos)</text>
 </svg>

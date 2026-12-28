@@ -1,161 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 265" width="1280" height="265" role="img" aria-label="Tech Ecosystem Overview">
 
-<defs>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;display=swap');
-text{font-family:'JetBrains Mono','Fira Code',monospace}
-@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes scan{0%{transform:translateY(-400px)}100%{transform:translateY(400px)}}
-@keyframes flow{0%{stroke-dashoffset:40}100%{stroke-dashoffset:0}}
-@keyframes dashDraw{0%{stroke-dashoffset:600}100%{stroke-dashoffset:0}}
-@keyframes nodePulse{0%,100%{r:3;opacity:.5}50%{r:4.8;opacity:1}}
-.pl{animation:pulse 3s ease-in-out infinite}
-.sc{animation:scan 9s linear infinite;opacity:.035}
-.flw{stroke-dasharray:6 6;animation:flow 2.5s linear infinite}
-.dd{stroke-dasharray:600;animation:dashDraw 3s ease-out forwards}
-.np{animation:nodePulse 2.6s ease-in-out infinite}
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
 </style>
-<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="shadow"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".65"/></filter>
-<linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#0f1511" stop-opacity=".88"/>
-  <stop offset="50%" stop-color="#080b09" stop-opacity=".92"/>
-  <stop offset="100%" stop-color="#0b100d" stop-opacity=".86"/>
-</linearGradient>
-<linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".35"/>
-  <stop offset="35%" stop-color="#ffffff" stop-opacity=".12"/>
-  <stop offset="70%" stop-color="#00ff41" stop-opacity=".08"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".28"/>
-</linearGradient>
-<linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity=".08"/>
-  <stop offset="45%" stop-color="#ffffff" stop-opacity=".02"/>
-  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".32"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity=".01"/>
-</linearGradient>
-<radialGradient id="ambient" cx="50%" cy="50%" r="55%">
-  <stop offset="0%" stop-color="#00ff41" stop-opacity=".07"/>
-  <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
-</radialGradient>
+<defs>
+  <radialGradient id="bg" cx=".22" cy=".25" r="1.05">
+    <stop offset="0%" stop-color="#05201a"/>
+    <stop offset="55%" stop-color="#020d0b"/>
+    <stop offset="100%" stop-color="#000403"/>
+  </radialGradient>
+  <radialGradient id="hglow" cx=".78" cy=".5" r=".65">
+    <stop offset="0%" stop-color="#10b981" stop-opacity=".11"/>
+    <stop offset="55%" stop-color="#0e7490" stop-opacity=".05"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".85" fill="#0f3b2e"/>
+  </pattern>
+  <linearGradient id="glassBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#06221b" stop-opacity=".76"/>
+    <stop offset="55%" stop-color="#03120f" stop-opacity=".88"/>
+    <stop offset="100%" stop-color="#041517" stop-opacity=".80"/>
+  </linearGradient>
+  <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#22d3ee" stop-opacity=".22"/>
+    <stop offset="78%" stop-color="#a78bfa" stop-opacity=".24"/>
+    <stop offset="100%" stop-color="#34d399" stop-opacity=".34"/>
+  </linearGradient>
+  <linearGradient id="glassShine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity=".09"/>
+    <stop offset="40%" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ecv" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="52%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="ec" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#34d399"/>
+    <stop offset="100%" stop-color="#22d3ee"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".35"/>
+    <stop offset="60%" stop-color="#22d3ee" stop-opacity=".10"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".92"/>
+    <stop offset="100%" stop-color="#0e7490" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="barPeak" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6ee7b7"/>
+    <stop offset="50%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#34d399" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".55"/>
+  </filter>
 </defs>
 
-<rect width="1200" height="250" fill="#030303"/>
-<rect x="0" y="0" width="1200" height="2" fill="#00ff41" class="sc"/>
+
+  <rect width="1280" height="265" fill="url(#bg)"/>
+  <rect width="1280" height="265" fill="url(#dots)"/>
+  <rect width="1280" height="265" fill="url(#hglow)"/>
 
 
-<g filter="url(#shadow)">
-  <rect x="12" y="10" width="376" height="230" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="13" y="11" width="374" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="12" y="10" width="376" height="230" rx="14" fill="url(#ambient)"/>
-  <line x1="26" y1="10.5" x2="374" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+  <g filter="url(#shadow)">
+    <rect x="12" y="10" width="396" height="245" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="13" y="11" width="394" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="30" y1="10.6" x2="390" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M12,24 V14 Q12,10 16,10 H26"/>
+      <path d="M394,10 H404 Q408,10 408,14 V24"/>
+      <path d="M408,241 V251 Q408,255 404,255 H394"/>
+      <path d="M26,255 H16 Q12,255 12,251 V241"/>
+    </g>
+<text x="36" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#34d399">STACK_01 // LANGUAGE_FOOTPRINT</text>
+<text x="36" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Primary Codebase Share</text>
+<text x="36" y="74" class="mono" font-size="8.5" fill="#64748b">3.28 MB across 14 detected languages</text>
 
-<text x="34" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">TECH_ECOSYSTEM // MATRIX</text>
-<text x="34" y="56" font-size="12.5" fill="#efefef" font-weight="700">Primary Stack Proficiency</text>
-
-    <text x="34" y="92" font-size="8" fill="#cfcfcf">TypeScript / JS</text>
-    <rect x="132" y="83" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="83" width="132.0" height="10" rx="3" fill="#00ff41" opacity="0.88"/>
-    <text x="304" y="91.5" font-size="7" fill="#738c79">79.5% code</text>
-    
-    <text x="34" y="116" font-size="8" fill="#cfcfcf">Python / AI / ML</text>
-    <rect x="132" y="107" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="107" width="118.8" height="10" rx="3" fill="#00ff41" opacity="0.80"/>
-    <text x="304" y="115.5" font-size="7" fill="#738c79">12 AI repos</text>
-    
-    <text x="34" y="140" font-size="8" fill="#cfcfcf">HTML / CSS / 3D</text>
-    <rect x="132" y="131" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="131" width="99.0" height="10" rx="3" fill="#00ff41" opacity="0.72"/>
-    <text x="304" y="139.5" font-size="7" fill="#738c79">Three.js / UI</text>
-    
-    <text x="34" y="164" font-size="8" fill="#cfcfcf">SQL / Supabase</text>
-    <rect x="132" y="155" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="155" width="90.8" height="10" rx="3" fill="#00ff41" opacity="0.64"/>
-    <text x="304" y="163.5" font-size="7" fill="#738c79">DB / Vector</text>
-    
-    <text x="34" y="188" font-size="8" fill="#cfcfcf">Java / C++ / C#</text>
-    <rect x="132" y="179" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="179" width="79.2" height="10" rx="3" fill="#00ff41" opacity="0.56"/>
-    <text x="304" y="187.5" font-size="7" fill="#738c79">DSA / Unity</text>
-    
-    <text x="34" y="212" font-size="8" fill="#cfcfcf">Cloud / Vercel</text>
-    <rect x="132" y="203" width="165" height="10" rx="3" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="132" y="203" width="85.8" height="10" rx="3" fill="#00ff41" opacity="0.48"/>
-    <text x="304" y="211.5" font-size="7" fill="#738c79">AWS / Edge</text>
-    
-
-
-<g filter="url(#shadow)">
-  <rect x="408" y="10" width="384" height="230" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="409" y="11" width="382" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="408" y="10" width="384" height="230" rx="14" fill="url(#ambient)"/>
-  <line x1="422" y1="10.5" x2="778" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
-
-<text x="430" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">MONTHLY_COMPARE // 2026</text>
-<text x="430" y="56" font-size="12.5" fill="#efefef" font-weight="700">Monthly Productivity Pulse</text>
-<text x="430" y="72" font-size="8" fill="#738c79">Verified commit &amp; PR events (Jun–Nov 2026)</text>
-
-    <rect x="440" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="440" y="105.0" width="32" height="100.0" rx="5" fill="rgba(0,255,65,0.48)" />
-    <text x="456" y="99.0" text-anchor="middle" font-size="8.5" fill="#bdbdbd" font-weight="700">10</text>
-    <text x="456" y="222" text-anchor="middle" font-size="7.5" fill="#777">JUN</text>
-    
-    <rect x="494" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="494" y="195.0" width="32" height="10.0" rx="5" fill="rgba(0,255,65,0.48)" />
-    <text x="510" y="189.0" text-anchor="middle" font-size="8.5" fill="#bdbdbd" font-weight="700">1</text>
-    <text x="510" y="222" text-anchor="middle" font-size="7.5" fill="#777">JUL</text>
-    
-    <rect x="548" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="548" y="95.0" width="32" height="110.0" rx="5" fill="#00ff41" filter="url(#glow)"/>
-    <text x="564" y="89.0" text-anchor="middle" font-size="8.5" fill="#00ff41" font-weight="700">11</text>
-    <text x="564" y="222" text-anchor="middle" font-size="7.5" fill="#777">AUG</text>
-    
-    <rect x="602" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="602" y="115.0" width="32" height="90.0" rx="5" fill="rgba(0,255,65,0.48)" />
-    <text x="618" y="109.0" text-anchor="middle" font-size="8.5" fill="#bdbdbd" font-weight="700">9</text>
-    <text x="618" y="222" text-anchor="middle" font-size="7.5" fill="#777">SEP</text>
-    
-    <rect x="656" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="656" y="195.0" width="32" height="10.0" rx="5" fill="rgba(0,255,65,0.48)" />
-    <text x="672" y="189.0" text-anchor="middle" font-size="8.5" fill="#bdbdbd" font-weight="700">1</text>
-    <text x="672" y="222" text-anchor="middle" font-size="7.5" fill="#777">OCT</text>
-    
-    <rect x="710" y="95" width="32" height="110" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(0,255,65,0.12)" stroke-width=".5"/>
-    <rect x="710" y="185.0" width="32" height="20.0" rx="5" fill="rgba(0,255,65,0.48)" />
-    <text x="726" y="179.0" text-anchor="middle" font-size="8.5" fill="#bdbdbd" font-weight="700">2</text>
-    <text x="726" y="222" text-anchor="middle" font-size="7.5" fill="#777">NOV</text>
-    
+    <text x="36" y="95" class="mono" font-size="9" fill="#cbd5e1">TypeScript</text>
+    <rect x="148" y="85" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="85" width="154.2" height="12" rx="4" fill="#34d399" opacity=".9"/>
+    <text x="342" y="94.5" class="mono" font-size="9" font-weight="700" fill="#34d399">69.4%</text>
+  
+    <text x="36" y="121" class="mono" font-size="9" fill="#cbd5e1">JavaScript</text>
+    <rect x="148" y="111" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="111" width="58.8" height="12" rx="4" fill="#2dd4bf" opacity=".9"/>
+    <text x="342" y="120.5" class="mono" font-size="9" font-weight="700" fill="#2dd4bf">10.1%</text>
+  
+    <text x="36" y="147" class="mono" font-size="9" fill="#cbd5e1">HTML</text>
+    <rect x="148" y="137" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="137" width="52.5" height="12" rx="4" fill="#22d3ee" opacity=".9"/>
+    <text x="342" y="146.5" class="mono" font-size="9" font-weight="700" fill="#22d3ee">8.0%</text>
+  
+    <text x="36" y="173" class="mono" font-size="9" fill="#cbd5e1">Dart</text>
+    <rect x="148" y="163" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="163" width="41.5" height="12" rx="4" fill="#67e8f9" opacity=".9"/>
+    <text x="342" y="172.5" class="mono" font-size="9" font-weight="700" fill="#67e8f9">5.0%</text>
+  
+    <text x="36" y="199" class="mono" font-size="9" fill="#cbd5e1">Python</text>
+    <rect x="148" y="189" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="189" width="33.9" height="12" rx="4" fill="#a78bfa" opacity=".9"/>
+    <text x="342" y="198.5" class="mono" font-size="9" font-weight="700" fill="#a78bfa">3.3%</text>
+  
+    <text x="36" y="225" class="mono" font-size="9" fill="#cbd5e1">CSS / SQL / C++</text>
+    <rect x="148" y="215" width="185" height="12" rx="4" fill="#03140f" stroke="#134e3a" stroke-width=".6"/>
+    <rect x="148" y="215" width="33.3" height="12" rx="4" fill="#6ee7b7" opacity=".9"/>
+    <text x="342" y="224.5" class="mono" font-size="9" font-weight="700" fill="#6ee7b7">3.2%</text>
+  
 
 
-<g filter="url(#shadow)">
-  <rect x="812" y="10" width="376" height="230" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
-  <rect x="813" y="11" width="374" height="48.0" rx="13" fill="url(#glassShine)"/>
-  <rect x="812" y="10" width="376" height="230" rx="14" fill="url(#ambient)"/>
-  <line x1="826" y1="10.5" x2="1174" y2="10.5" stroke="#ffffff" stroke-opacity=".18" stroke-width=".7"/>
-</g>
+  <g filter="url(#shadow)">
+    <rect x="424" y="10" width="432" height="245" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="425" y="11" width="430" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="442" y1="10.6" x2="838" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M424,24 V14 Q424,10 428,10 H438"/>
+      <path d="M842,10 H852 Q856,10 856,14 V24"/>
+      <path d="M856,241 V251 Q856,255 852,255 H842"/>
+      <path d="M438,255 H428 Q424,255 424,251 V241"/>
+    </g>
+<text x="444" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#22d3ee">STACK_02 // CAPABILITY_LAYER</text>
+<text x="444" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Core Frameworks &amp; Runtimes</text>
+<text x="444" y="74" class="mono" font-size="8.5" fill="#64748b">Verified production &amp; AI repository stack</text>
 
-<text x="836" y="38" font-size="8.5" fill="#00ff41" letter-spacing="1.8">REPO_COMPOSITION // 22 REPOS</text>
-<text x="836" y="56" font-size="12.5" fill="#efefef" font-weight="700">Domain Distribution</text>
-<text x="836" y="72" font-size="8" fill="#738c79">54 total stars · 4 forks across public repos</text>
+    <rect x="444" y="86" width="392" height="42" rx="8" fill="rgba(3,20,15,0.72)" stroke="#134e3a" stroke-width=".8"/>
+    <text x="458" y="102" class="mono" font-size="9.5" font-weight="700" fill="#f0fdf4">Frontend &amp; 3D</text>
+    <text x="822" y="102" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#34d399">95%</text>
+    <text x="458" y="118" class="mono" font-size="8.2" fill="#94a3b8">React 19 · TanStack · Three.js · Tailwind · Vite</text>
+  
+    <rect x="444" y="138" width="392" height="42" rx="8" fill="rgba(3,20,15,0.72)" stroke="#134e3a" stroke-width=".8"/>
+    <text x="458" y="154" class="mono" font-size="9.5" font-weight="700" fill="#f0fdf4">AI &amp; Vision</text>
+    <text x="822" y="154" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#22d3ee">90%</text>
+    <text x="458" y="170" class="mono" font-size="8.2" fill="#94a3b8">ReAct Agents · RAG · MediaPipe · CNN · GAN · OpenCV</text>
+  
+    <rect x="444" y="190" width="392" height="42" rx="8" fill="rgba(3,20,15,0.72)" stroke="#134e3a" stroke-width=".8"/>
+    <text x="458" y="206" class="mono" font-size="9.5" font-weight="700" fill="#f0fdf4">Backend &amp; Cloud</text>
+    <text x="822" y="206" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#a78bfa">84%</text>
+    <text x="458" y="222" class="mono" font-size="8.2" fill="#94a3b8">FastAPI · Nitro · Supabase · MongoDB · AWS · Vercel</text>
+  
 
-    <text x="836" y="102" font-size="8.5" fill="#dcdcdc" font-weight="600">AI / ML / Agents &amp; Vision</text>
-    <text x="1156" y="102" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">12 / 22</text>
-    <rect x="836" y="110" width="320" height="12" rx="4" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.14)" stroke-width=".5"/>
-    <rect x="836" y="110" width="174.5" height="12" rx="4" fill="#00ff41" opacity=".85"/>
-    
-    <text x="836" y="144" font-size="8.5" fill="#dcdcdc" font-weight="600">Full-Stack Web &amp; 3D Apps</text>
-    <text x="1156" y="144" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">7 / 22</text>
-    <rect x="836" y="152" width="320" height="12" rx="4" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.14)" stroke-width=".5"/>
-    <rect x="836" y="152" width="101.8" height="12" rx="4" fill="#1ed760" opacity=".85"/>
-    
-    <text x="836" y="186" font-size="8.5" fill="#dcdcdc" font-weight="600">Core Utilities &amp; Tools</text>
-    <text x="1156" y="186" text-anchor="end" font-size="8.5" fill="#00ff41" font-weight="700">3 / 22</text>
-    <rect x="836" y="194" width="320" height="12" rx="4" fill="rgba(255,255,255,0.04)" stroke="rgba(0,255,65,0.14)" stroke-width=".5"/>
-    <rect x="836" y="194" width="43.6" height="12" rx="4" fill="#6ee78f" opacity=".85"/>
-    
+
+  <g filter="url(#shadow)">
+    <rect x="872" y="10" width="396" height="245" rx="14" fill="url(#glassBg)" stroke="url(#glassRim)" stroke-width="1"/>
+    <rect x="873" y="11" width="394" height="54.0" rx="13" fill="url(#glassShine)"/>
+    <line x1="890" y1="10.6" x2="1250" y2="10.6" stroke="#ffffff" stroke-opacity=".22" stroke-width=".75"/>
+  </g>
+    <g stroke="#34d399" stroke-width="1.3" fill="none" opacity=".75">
+      <path d="M872,24 V14 Q872,10 876,10 H886"/>
+      <path d="M1254,10 H1264 Q1268,10 1268,14 V24"/>
+      <path d="M1268,241 V251 Q1268,255 1264,255 H1254"/>
+      <path d="M886,255 H876 Q872,255 872,251 V241"/>
+    </g>
+<text x="888" y="39" class="mono" font-size="9.5" letter-spacing="1.6" fill="#a78bfa">STACK_03 // REPO_PORTFOLIO</text>
+<text x="888" y="59" class="sans" font-size="14" font-weight="700" fill="#f0fdf4">Domain Architecture Split</text>
+<text x="888" y="74" class="mono" font-size="8.5" fill="#64748b">22 Public Repos · 54 Stars ★ · 4 Forks</text>
+
+    <text x="888" y="92" class="sans" font-size="11" font-weight="600" fill="#e2e8f0">AI / ML / Agents &amp; Vision</text>
+    <text x="1224" y="92" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#34d399">12 / 22 repos</text>
+    <rect x="888" y="102" width="336" height="14" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <rect x="888" y="102" width="183.3" height="14" rx="5" fill="#34d399" opacity=".88"/>
+  
+    <text x="888" y="140" class="sans" font-size="11" font-weight="600" fill="#e2e8f0">Full-Stack Web &amp; 3D Systems</text>
+    <text x="1224" y="140" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#22d3ee">7 / 22 repos</text>
+    <rect x="888" y="150" width="336" height="14" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <rect x="888" y="150" width="106.9" height="14" rx="5" fill="#22d3ee" opacity=".88"/>
+  
+    <text x="888" y="188" class="sans" font-size="11" font-weight="600" fill="#e2e8f0">Core Tools &amp; Utilities</text>
+    <text x="1224" y="188" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#a78bfa">3 / 22 repos</text>
+    <rect x="888" y="198" width="336" height="14" rx="5" fill="#03140f" stroke="#134e3a" stroke-width=".7"/>
+    <rect x="888" y="198" width="45.8" height="14" rx="5" fill="#a78bfa" opacity=".88"/>
+  
 </svg>

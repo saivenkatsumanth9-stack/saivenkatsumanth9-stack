@@ -14,21 +14,74 @@
 
 </div>
 
-
-
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/workspace.svg" width="100%" alt="Animated isometric developer workspace"/>
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- 01 // IDENTITY_CORE — ABOUT ME                                 -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
+<img src="./assets/hdr-about.svg" width="100%" alt="01 // IDENTITY_CORE"/>
+<img src="./assets/dashboard-about.svg" width="100%" alt="About Peddi Sai Venkat Sumanth — Identity & Active Modules"/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### `▸ WHOAMI // ABOUT_ME`
+
+Hi, I'm **Peddi Sai Venkat Sumanth** — an **AI Engineer** and **Full-Stack Software Developer** pursuing my **B.Tech in Computer Science &amp; Engineering (2023–2027)** at **NNRES, Hyderabad**.
+
+- 🧠 **What drives me:** Turning complex real-world friction into explainable AI and clean full-stack products.
+- ⚡ **How I build:** Learn by shipping — from deterministic **ReAct tool-use agents** and **RAG Q&amp;A systems** to **MediaPipe computer vision games** and **GovTech decision-support portals**.
+- 🌐 **Beyond code:** Continuous system design, **80+ LeetCode** problem solving, and multi-cloud foundations (**AWS · MongoDB · ServiceNow CAD**).
+
+</td>
+<td width="50%" valign="top">
+
+#### `▸ TELEMETRY // QUICK_SPEC`
+
+| Parameter | Signal |
+|:---|:---|
+| `NODE.ID` | **PSVS-01** (`saivenkatsumanth9-stack`) |
+| `COORDINATES` | **Hyderabad, Telangana** (`17.3850°N · 78.4867°E`) |
+| `PRIMARY_FOCUS` | **Agentic AI · RAG · Computer Vision · React 19** |
+| `SHIPPED_FLAGSHIP` | [**BENEFITX Live GovTech**](https://benefit-navigator-main.vercel.app) &amp; [**Portfolio**](https://psvs-portfolio.vercel.app/) |
+| `COLLAB_STATUS` | **Open to AI Engineering, Full-Stack &amp; OSS** |
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- 03 // DATA_ANALYTICS — ENHANCED MULTI-MODAL SUITE              -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/hdr-analytics.svg" width="100%" alt="03 // DATA_ANALYTICS"/>
-<img src="./assets/dashboard-graphs-1.svg" width="100%" alt="Languages, skill radar and repository growth"/>
-<img src="./assets/dashboard-graphs-2.svg" width="100%" alt="Contribution heatmap and coding rhythm"/>
+
+<!-- Tier 1: Verified Telemetry + Builder Rank Ring + Trophy Vault -->
+<img src="./assets/dashboard-telemetry.svg" width="100%" alt="Verified GitHub Telemetry & Engineering Trophy Vault"/>
+
+<!-- Tier 2: Dual-Ring Language Sunburst + Dual-Layer Radar + Smooth Growth Spline -->
+<img src="./assets/dashboard-graphs-1.svg" width="100%" alt="Dual-Ring Language Sunburst, Engineering Radar and Repository Scaling Curve"/>
+
+<!-- Tier 3: Live 52-Week Glass Heatmap Matrix + 7-Day Polar Rose Chart -->
+<img src="./assets/dashboard-graphs-2.svg" width="100%" alt="52-Week Contribution Heatmap and Weekday Polar Rose Chart"/>
+
+<!-- Tier 4: Dual-Metric Monthly Momentum Combo + Repository Impact Constellation -->
+<img src="./assets/dashboard-graphs-3.svg" width="100%" alt="Monthly Volume vs Active Days Combo Chart and Repository Impact Constellation"/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=saivenkatsumanth9-stack&bg_color=050806&title_color=00ff41&show_icons=true&text_color=9a9a9a&icon_color=00ff41&border_color=13301a&include_all_commits=true" width="49%" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com?user=saivenkatsumanth9-stack&background=050806&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=9a9a9a&currStreakNum=E8E8E8&sideNums=E8E8E8&dates=777777&stroke=13301a&border=13301a" width="49%" alt="GitHub streak"/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saivenkatsumanth9-stack&bg_color=050806&title_color=00ff41&color=00ff41&line=00ff41&point=ffffff&area=true&area_color=00ff41&custom_title=Live%20Contribution%20Stream" width="100%" alt="Activity graph"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=saivenkatsumanth9-stack&background=020d0b&ring=34d399&fire=22d3ee&currStreakLabel=34d399&sideLabels=94a3b8&currStreakNum=f0fdf4&sideNums=e2e8f0&dates=64748b&stroke=134e3a&border=134e3a" width="66%" alt="GitHub Streak Stats"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saivenkatsumanth9-stack&bg_color=020d0b&color=34d399&line=22d3ee&point=a78bfa&area_color=10b981&area=true&hide_border=false&border_color=134e3a&custom_title=Live%20Contribution%20Stream&title_color=34d399" width="100%" alt="Live Contribution Activity Graph"/>
 
 <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contributions"/>
 
@@ -66,7 +119,7 @@
 <h3>04 · BODY IQ</h3>
 <p>Workout planning, PR monitoring and performance analytics</p>
 <p><code>TypeScript · Analytics</code></p>
-<a href="https://github.com/saivenkatsumanth9-stack?tab=repositories"><b>Source →</b></a>
+<a href="https://github.com/saivenkatsumanth9-stack/BODY-IQ-"><b>Source →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>05 · STUDYBUDDY AI</h3>
@@ -78,7 +131,7 @@
 <h3>06 · NUTRI-IQ</h3>
 <p>Turns food photos into portion-level nutrition insights</p>
 <p><code>AI vision · Full-stack</code></p>
-<a href="https://github.com/saivenkatsumanth9-stack?tab=repositories"><b>Source →</b></a>
+<a href="https://github.com/saivenkatsumanth9-stack/NUTRI-IQ"><b>Source →</b></a>
 </td>
 </tr>
 </table>
