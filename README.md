@@ -17,6 +17,7 @@
 
 
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
+<img src="./assets/workspace.svg" width="100%" alt="Animated isometric developer workspace"/>
 <img src="./assets/hdr-ecosystem.svg" width="100%" alt="02 // TECH_ECOSYSTEM"/>
 <img src="./assets/tech-orbit.svg" width="100%" alt="Orbiting tech ecosystem: languages, frameworks, AI, cloud and tools"/>
 
