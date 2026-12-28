@@ -18,10 +18,7 @@
 
 <img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/workspace.svg" width="100%" alt="Animated isometric developer workspace"/>
-<img src="./assets/hdr-ecosystem.svg" width="100%" alt="02 // TECH_ECOSYSTEM"/>
-<img src="./assets/tech-orbit.svg" width="100%" alt="Orbiting tech ecosystem: languages, frameworks, AI, cloud and tools"/>
 
-<img src="./assets/dashboard-divider.svg" width="100%" alt=""/>
 <img src="./assets/hdr-analytics.svg" width="100%" alt="03 // DATA_ANALYTICS"/>
 <img src="./assets/dashboard-graphs-1.svg" width="100%" alt="Languages, skill radar and repository growth"/>
 <img src="./assets/dashboard-graphs-2.svg" width="100%" alt="Contribution heatmap and coding rhythm"/>
